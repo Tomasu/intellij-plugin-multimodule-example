@@ -1,0 +1,1 @@
+This is an example intellij plugin project using modules
